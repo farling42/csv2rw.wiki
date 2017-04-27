@@ -44,6 +44,8 @@ _(Go to the "Share" tab, select "Import", click on the box next to "File to Impo
 
 _(Go to the "Manage" tab, find the category you copied, select "Move All Articles to Category" or "Move All Topics to Category" and select the predefined category._
 
+***
+
 # NOTES
 
 The reason that you have to create your own copy of a predefined category is because some data is missing in the structure-only export file for predefined categories/articles.
