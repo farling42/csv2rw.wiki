@@ -6,4 +6,4 @@ The intention is to utilise a simple drag-and-drop mechanism to allow anybody to
 
 ![Main Screen](https://cloud.githubusercontent.com/assets/17485384/25318090/0310710e-287f-11e7-9c25-2764ddc919a2.png)
 
-
+[How to use it](https://github.com/farling42/csv2rw/wiki/Instructions-for-Use) is very simple.
