@@ -46,7 +46,7 @@ _(Go to the "Manage" tab, find the category you copied, select "Move All Article
 
 ***
 
-# NOTES
+### NOTES
 
 The reason that you have to create your own copy of a predefined category is because some data is missing in the structure-only export file for predefined categories/articles.
 
