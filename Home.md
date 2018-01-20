@@ -4,7 +4,7 @@ This project aims to provide a general-purpose tool for converting CSV files int
 
 The intention is to utilise a simple drag-and-drop mechanism to allow anybody to migrate their data from their own programs into the amazing tool that is [Realm Works](http://www.wolflair.com/realmworks).
 
-![Main Screen](https://cloud.githubusercontent.com/assets/17485384/25766566/3637236e-31eb-11e7-9080-c3218be5d3db.png)
+![Main Screen](https://user-images.githubusercontent.com/17485384/35185226-9fc459b2-fdf8-11e7-84f6-34c4a7b7ca39.png)
 
 [How to use it](https://github.com/farling42/csv2rw/wiki/Instructions-for-Use) is very simple.
 
