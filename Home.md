@@ -13,3 +13,5 @@ The intention is to utilise a simple drag-and-drop mechanism to allow anybody to
 Downloads stats are available [here](http://www.somsubhra.com/github-release-stats/?username=farling42&repository=csv2rw).
 
 Raw release stats are available [here](https://api.github.com/repos/farling42/csv2rw/releases).
+
+The forum thread about the tool is [here](http://forums.wolflair.com/showthread.php?t=58156).
