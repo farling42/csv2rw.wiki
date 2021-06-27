@@ -10,7 +10,7 @@ The intention is to utilise a simple drag-and-drop mechanism to allow anybody to
 
 ## Here are some stats
 
-Downloads stats are available [here](http://www.somsubhra.com/github-release-stats/?username=farling42&repository=csv2rw).
+Downloads stats are available [here](https://tooomm.github.io/github-release-stats/?username=farling42&repository=csv2rw).
 
 Raw release stats are available [here](https://api.github.com/repos/farling42/csv2rw/releases).
 
